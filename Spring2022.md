@@ -2,7 +2,7 @@ Welcome to the spring2022 wiki!
 
 This page will show you how to navigate to your oreilly textbook.
 
-Firstly copy the link below and paste it into the url of a new tab.
+Firstly click the link below or copy and paste it into the url of a new tab.
 
 https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/-/9780134393193/?ar&orpq&email=%5Eu
 
