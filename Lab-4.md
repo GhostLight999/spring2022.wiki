@@ -1,0 +1,3 @@
+Processor Simulation Lab
+
+This lab had us download a CPU simulators and then head us create programs within it. This was to further expand our knowledge regarding the hardware and program production utilizing the simulator. We were given multiple questions asking us to create specific programs. The first of these was to move the value 5 to register R00. From there are on the problems got a bit more complicated and we had to study the commands and instructions utilized within the simulator. Using these commands such as adding registers and comparing them we were able to create the specific programs necessary to finish the lab.
