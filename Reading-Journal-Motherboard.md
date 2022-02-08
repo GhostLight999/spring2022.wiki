@@ -1,0 +1,9 @@
+This weeks reading had us tackle selected sections from chapter 6 and answer numerous questions within our homework and here within the reading journal. The first section of the reading was memory overview followed by planning a memory installation, windows disk caching, monitoring memory usage in windows, and flash memory. The questions within our homework has us answer problems related to busses, caches, clock cycles, virtualization, and real world limitations. Within this reading journal we are asked the following two questions.
+
+Based on the number of applications you typically run and the amount of physical RAM on your system, do you think your personal computer should use a larger or smaller page file? 
+
+Based on my system which contains 32GB of RAM, and me only using my computer for school, gaming, and streaming. My computer should use a small page file due to the fact I wont be needing/utilizing the page file really at all.
+
+secondly have I ever had issues with a program using excessive amounts of memory or disk space and slowing down my computer? If so, how did I identify and solve the problem?
+
+I have personally had numerous issues as I have grown up with technology organizing my computer. As soon as I got my first laptop my upkeep was not good, I just kept downloading more and more information on top of playing games without defragging or cleaning my PC. As I absorbed more information my computer stared to work slower and slower until the point where I could not even use the laptop to its fullest. After speaking to a friend I learned about cleaning my computer through trusted sources as well as defragging to make more space on my computer.
