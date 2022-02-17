@@ -1,0 +1,3 @@
+Lab 8 - Partitions
+
+The basics of this lab gave us a better understanding of partitions and specifically commands within the cmd related to disks. We first utilized the disk management program to garner further knowledge of our own disks. We relayed how many physical disks we had and partitions. Next we opened up the virtual machine and ran the cmd as an administrator so we could access the diskpart command. We experimented with this command and were able to learn the specifics regarding our disks as well as our computer GUID. GUID is a personalized ID assigned to your computer using an 128 bit text string. We finished this lab by running the command chkdsk and learned about what our computers would do to try an fix a damaged disk.
