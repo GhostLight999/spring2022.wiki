@@ -1,0 +1,3 @@
+lab 9 Hardware
+
+This lab was simple and fun, we were assigned a motherboard and asked to find the different parts essential to building a computer that would still be compatible with the motherboard. We found a power supply, a processor, a secondary memory, an operating system, RAM, a case, and lastly a GPU. We used the website Newegg which is used by most people when shopping for PC parts or building a pc in general. We had to look closely at specs of each piece of technology and learned more about the hardware of computers as a whole.
